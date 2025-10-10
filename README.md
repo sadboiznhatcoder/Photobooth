@@ -32,16 +32,16 @@ To get a local copy of the project up and running, follow these simple steps:
 
 1.  **Clone the repository**:
     ```bash
-    git clone https://github.com/Manish-Tamang/grade10.git
+    git clone https://github.com/Manish-Tamang/yeti-photobooth.git
     ```
 2.  **Navigate to the project directory**:
     ```bash
-    cd grade10
+    cd yeti-photobooth
     ```
 3.  **Install dependencies**:
     Using npm:
     ```bash
-    npm install
+    npm install --force
     ```
     Or using pnpm (recommended if you have `pnpm-lock.yaml`):
     ```bash

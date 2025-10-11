@@ -1,5 +1,5 @@
 
-![Site Preview](../public/preview.png)
+![Site Preview](https://github.com/Web-Nepal/yeti-photobooth/blob/main/public/preview.png?raw=true)
 ![Logo](https://github.com/Manish-Tamang/yeti-photobooth/blob/main/public/yeti.png?raw=true)
 
 
